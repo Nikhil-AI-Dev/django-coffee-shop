@@ -1,6 +1,3 @@
-from datetime import date
-
-readme_content = f"""\
 # ☕ Dearborn Coffee Shop – Django Web App
 
 Welcome to the **Dearborn Coffee Shop**!  
@@ -46,12 +43,46 @@ A responsive, full-featured Django application for a modern coffee shop, deploye
    ```bash
    git clone https://github.com/yourusername/coffee-shop.git
    cd coffee-shop
-🚀 Deployment Info (Render)
-Static files via WhiteNoise
+   ```
+2. Create and activate a virtual environment:
+   ```bash
+   python -m venv .venv
+   source .venv/bin/activate
+   ```
+   On Windows (PowerShell):
+   ```powershell
+   .venv\Scripts\Activate.ps1
+   ```
+3. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. Set required environment variables (example for local development):
+   ```bash
+   export DJANGO_SECRET_KEY="change-me"
+   export DEBUG=True
+   export ALLOWED_HOSTS="127.0.0.1,localhost"
+   ```
+5. Apply migrations and create a superuser:
+   ```bash
+   python manage.py migrate
+   python manage.py createsuperuser
+   ```
+6. Run the development server:
+   ```bash
+   python manage.py runserver
+   ```
 
-Media via Cloudinary
+---
 
-Environment variables configured in Render Dashboard
+## 🚀 Deployment Info (Render)
+
+- Static files via WhiteNoise
+- Media via Cloudinary
+- Environment variables configured in Render Dashboard
+
+---
+
 ## 📸 Screenshots
 
 ![Homepage](screenshots/homepage.png)  
